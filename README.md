@@ -3,15 +3,6 @@
 Hi 👋 My name is Aleksey
 ==================================
 
-Adobe Certified Professional, Full-Stack PHP engineer, Mentor at Riga TechGirls
--------------------------------------------------------------------------------
-
-Something that I love about programming is the opportunity to work with people from a wide range of disciplines, build new software architecture and learn something new everyday. Also i love to teach - I'm mentor at Riga TechGirls.
-
-* 🌍  I'm based in Riga, Latvia
-* 🚀  I'm currently working on [DiscoverCars](http://www.discovercars.com/)
-* 🧠  I'm learning GatsbyJS, Symfony6
-* ⚡  I enjoy riding motorcycle and deep house music.
 
 ### Skills
 
